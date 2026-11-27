@@ -1,0 +1,6 @@
+option('libcurl', type: 'boolean', value: true, description: 'http/https/ftp URLs via libcurl')
+option('gcs', type: 'boolean', value: true, description: 'Google Cloud Storage URLs (needs libcurl)')
+option('s3', type: 'boolean', value: true, description: 'Amazon S3 URLs (needs libcurl and libcrypto)')
+option('bz2', type: 'boolean', value: true, description: 'bzip2 codec for CRAM')
+option('lzma', type: 'boolean', value: true, description: 'LZMA codec for CRAM')
+option('libdeflate', type: 'boolean', value: true, description: 'libdeflate for faster BGZF (de)compression and CRC32')
